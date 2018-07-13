@@ -1,1 +1,1 @@
-The **Procpar Panel** is a GTK widget for displaying, searching and scrolling through parameters stored in a Varian procpar file.
+The **Procpar Panel** is a GTK widget for displaying, searching and scrolling through parameters stored in a Varian procpar file.![Procpar Panel Screenshot](https://github.com/gryk/CONNJUR_spike/blob/master/images/procparPanel.png)
