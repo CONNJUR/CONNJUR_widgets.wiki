@@ -1,1 +1,0 @@
-![Procpar Panel Screenshot](https://github.com/gryk/CONNJUR_spike/blob/master/images/procparPanel.png)
