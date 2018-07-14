@@ -1,1 +1,1 @@
-<img align="right" src="https://github.com/gryk/CONNJUR_spike/blob/master/images/channelMappingPanel.png" width = "240"> The **Channel Mapping Panel** is a GTK widget for organizing the experimental channel / axis mappings. <P> Example code is shown below:
+<img src="https://github.com/gryk/CONNJUR_spike/blob/master/images/channelMappingPanel.png" width = "240"> The **Channel Mapping Panel** is a GTK widget for organizing the experimental channel / axis mappings. <P> Example code is shown below:
