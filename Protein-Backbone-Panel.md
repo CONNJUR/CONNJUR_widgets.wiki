@@ -1,0 +1,1 @@
+<img align="right" src="https://github.com/gryk/CONNJUR_spike/blob/master/images/ProteinBackboneWidget.png" width = "240"> The **Protein Backbone Panel** is a GTK/cairo widget for highlighting the atoms observed in a given NMR experiment. <P> Example code is shown below:
