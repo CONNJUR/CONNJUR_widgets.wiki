@@ -3,7 +3,7 @@
 
 ```
 procparView = GTK_TREE_VIEW(gtk_builder_get_object(builder,"procparTreeView"));
-procparStore = parseProcpar(argv[1]);
+procparStore = parseProcpar(filename);
 gtk_tree_view_set_model(procparView,GTK_TREE_MODEL(procparStore));
 gtk_tree_view_set_enable_search(procparView,TRUE);
 gtk_tree_view_set_search_entry(procparView,GTK_ENTRY(gtk_builder_get_object(builder,"procparSearchEntry")));
