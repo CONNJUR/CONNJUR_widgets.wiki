@@ -1,0 +1,1 @@
+<img align="right" src="https://github.com/gryk/CONNJUR_spike/blob/master/images/SamplingPanel.png" width = "240"> The **Non-uniform Sampling Panel** is a GTK/cairo widget for displaying a scrollable list of the sampling schedule along with a graphical display of the sampling coverage. <P> Example code is shown below:
