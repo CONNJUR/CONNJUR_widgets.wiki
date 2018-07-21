@@ -1,2 +1,2 @@
 # CONNJUR / NMRbox Widget Library
-Description to go here.
+<img align="left" src="https://github.com/gryk/CONNJUR_spike/images/logo.gif" width = "240"> The **Procpar Panel** is a GTK widget for displaying, searching and scrolling through parameters stored in a Varian procpar 
