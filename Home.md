@@ -1,4 +1,4 @@
 # CONNJUR / NMRbox Widget Library
-<img align="left" src="https://github.com/gryk/CONNJUR_spike/blob/master/images/widget_02.gif" width = "240"> **CONNJUR Spike** is a repository for spike solutions to various metadata management problems.  These spikes are designed for use within  [NMRbox](https://www.nmrbox.org) virtual machines.
+<img align="left" src="https://github.com/gryk/CONNJUR_spike/blob/master/images/logo.gif" width = "240"> **CONNJUR Spike** is a repository for spike solutions to various metadata management problems.  These spikes are designed for use within  [NMRbox](https://www.nmrbox.org) virtual machines.
 <P>
 The first spikes released here are a series of graphical widgets based on the GTK+ library used in the LINUX operating systems used by NMRbox.  This code base is written primarily in C and includes both graphical widgets as well as base code for parsing the various NMR file formats, <a href="https://github.com/CONNJUR/CONNJUR_ML">CONNJUR_ML</a>, and RDF.  Individual widgets have separate wiki pages documenting their use.
