@@ -6,7 +6,7 @@ The drawing code is broken into four blocks.
 4.  Atoms are drawn on top of scaffold. 
 <P>  Coloring of the atoms is customized by passing a data structure for that purpose.  <P>Example code is shown below:
 
-```
+```C
 AtomColor myColor = getAtomColors(varianPars.seqfil);
 GtkWidget *drawArea;
 drawArea = GTK_WIDGET(gtk_builder_get_object(builder,"drawingarea1"));
